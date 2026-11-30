@@ -17,6 +17,13 @@
       "summary": "Extracted blender-reflective-surfaces skill from Max Hay YouTube tutorial. Symlinked ~/.claude/skills/ to Dropbox for cross-machine sync.",
       "files_changed": ["Input/Max Hay/How To Make Realistic Wet Concrete Textures In Blender.md", "Output/max-hay/how-to-make-realistic-wet-concrete-textu-dEybjA6G5Lg/*"],
       "pending": ["Set up Mac symlinks", "Batch process remaining Blender Guru transcripts"]
+    },
+    {
+      "date": "2026-11-30",
+      "brain": "Claude (Opus 4.6, Sonnet 5.5)",
+      "summary": "Skill value test on blender-reflective-surfaces; built and installed app-verification from Lauren Tan talks; used it on samwillsmixing.com and released two fixes",
+      "files_changed": ["Skills/app-verification/*", "Config/local.settings.json (ignored)", "Documentation/AI_CONTEXT.md", "Documentation/TOOLBOX.md", ".github/memory.json", ".github/ai-activity-log.md"],
+      "pending": ["Try app-verification on a second project", "Decide on branch claude/competent-babbage-a65f65", "Set up Mac symlinks", "Batch process remaining Blender Guru transcripts"]
     }
   ],
   "decisions": [

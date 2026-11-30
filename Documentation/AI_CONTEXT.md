@@ -56,9 +56,26 @@ python Source/forge.py sync-command
 # From any project: /forge "path/to/transcript.md"
 ```
 
+## Recent Session History
+
+### 2026-11-30 (Latest Session)
+**Brain:** Claude (Opus 4.6 for session start, then Sonnet 5.5). Builds: MiniMax (website driver) and Claude subagents. Reviews: MiniMax and Claude Opus. Codex capped until 4 Dec.
+**Focus:** Lauren Tan talks, a skill value test, and a new app checking skill.
+
+**Completed:**
+- Tested `blender-reflective-surfaces` with and without the skill: 12 renders, two blind judges. Tie on two scenes, ahead only on the large floor, sample too small to call. Results: `D:\Claude Workspace\Skill Forge\eval-reflective-2026-11-30` (STUDIO-2).
+- Built `app-verification` from the Tan talks (`Output/lauren-tan/app-verification`), promoted it to the shared skills, tracked copy in `Skills/app-verification/`.
+- Used it on samwillsmixing.com: tool `verify-site` (website branch `feat/verify-app`, local only); 1,279 public and 1,317 database pages checked; two fixes released (`4e66f35f`). Findings: website `Documentation/Reviews/2026-11-30/site_check.html`.
+- `Config/local.settings.json`: removed the Home PC skills and commands paths so promote uses each PC's own folder.
+
+**Key Learnings:**
+- The validator checks a skill's layout only. Whether a skill helps needs a with and without run.
+- Fresh subagents carry the full global setup, about 170k tokens each, so skill tests are costly this way.
+
 ## Current State
+- `Output/` is ignored by git on purpose; `Skills/` holds tracked copies of skills worth history
 - Pipeline fully functional and tested end-to-end
-- `forge doctor` reports 10/10 PASS (WARN for local.settings.json, FAIL for YouTube Transcription project path — both non-blocking for inline transcripts)
+- `forge doctor` reports 10/10 PASS as of 2026-05-15 (not re-run since; YouTube Transcription path in `local.settings.json` is stale)
 - `/forge` global skill installed in `~/.claude/commands/` + brain folders
 - First successful extraction: Donut Finale transcript -> 2 skills (`blender-lighting`, `blender-rendering`) with 17 references total
 - Second successful extraction: Max Hay "Wet Concrete Textures" -> 1 skill (`blender-reflective-surfaces`) with 7 references
@@ -70,6 +87,11 @@ python Source/forge.py sync-command
 - `SYMLINK_SETUP.md` created in Dropbox Claude Code Brain folder with Mac/Windows symlink instructions
 
 ## What's Next
+- Try `app-verification` on a second project; check it starts without being named
+- Possible: a cheap `forge test` command (with and without a skill); needs a clean headless Claude login
+- Decide on the old branch `claude/competent-babbage-a65f65` (tag `archive/competent-babbage-a65f65`)
+
+Older items:
 1. **Batch-process remaining donut transcripts** — `/forge --channel "Blender Guru"` for the other 7 videos
 2. **Process more Max Hay tutorials** — proven source of high-quality Blender techniques
 3. Try a non-Blender domain — e.g. a mixing tutorial — to validate the prompt works domain-agnostic

@@ -50,6 +50,9 @@ The extraction prompt template. Contains the rules, schema, naming conventions, 
 ### Commands/forge.md
 Source-controlled global skill. Synced to `~/.claude/commands/forge.md` (and brain folders) via `forge sync-command`. Thin wrapper that calls into `forge.py` subcommands.
 
+### Skills/app-verification/
+Added by: Claude (Sonnet 5.5), 2026-11-30. Tracked copy of the installed `app-verification` skill: `SKILL.md`, four reference notes, and `templates/website-drive.mjs` (Next.js browser driver with a write guard; project values must be changed before use). Keep in step with `~/.claude/skills/app-verification/`.
+
 ## Output Format
 
 ```
