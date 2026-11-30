@@ -19,3 +19,4 @@
 [2026-11-30 13:09 STUDIO-2] Claude (Sonnet 5.5) - DONE: Website release live: Vercel deployment READY for 4e66f35f; live /hits has no console errors and the live Dubai page is 375 px wide at phone size. Neon branch verify-site-2026-11-30 still to delete. (claims not checked)
 [2026-11-30 13:16 STUDIO-2] Claude (Sonnet 5.5) - DONE: Deleted temporary Neon branch verify-site-2026-11-30 (br-bitter-math-abbbd0pt) on Sam's yes. Production branch untouched. (claims not checked)
 [2026-11-30 13:17 STUDIO-2] Claude (Sonnet 5.5) - DONE: app-verification skill staged in Output/ (ignored by git), installed to shared skills; verify-site tool committed on website branch feat/verify-app (local only). (claims not checked)
+[2026-11-30 13:19 STUDIO-2] Claude (Sonnet 5.5) - DONE: Added a tracked copy of the installed app-verification skill under Skills/app-verification.
